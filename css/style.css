@@ -1,0 +1,117 @@
+body {
+  margin: 0;
+  padding: 20px 10px;
+  font-family: Verdana, sans-serif;
+  background: #fbf7f1;
+  color: #3d3d3d;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  color: #a8646f;
+  text-align: center;
+  margin: 10px 0 20px;
+}
+
+.calc {
+  max-width: 320px;
+  margin: 0 auto;
+  background: #fff;
+  border: 1px solid #eadfd3;
+  padding: 18px;
+}
+
+.screen {
+  background: #f6ece6;
+  border: 1px solid #eadfd3;
+  padding: 8px 10px;
+  margin-bottom: 15px;
+}
+
+.screen input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  text-align: right;
+  font-family: Verdana, sans-serif;
+  box-sizing: border-box;
+  outline: none;
+}
+
+#history {
+  font-size: 13px;
+  color: #888;
+  height: 18px;
+}
+
+#display {
+  font-size: 32px;
+  color: #3d3d3d;
+}
+
+#display.error {
+  font-size: 18px;
+  color: #c0392b;
+}
+
+.keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.keys button {
+  padding: 16px 0;
+  font-size: 18px;
+  font-family: Verdana, sans-serif;
+  background: #faf5f0;
+  border: 1px solid #eadfd3;
+  color: #3d3d3d;
+  cursor: pointer;
+}
+
+.keys button:active {
+  background: #eadfd3;
+}
+
+.keys .fn {
+  background: #efe6dd;
+}
+
+.keys .op {
+  background: #f2d9dc;
+  color: #7a3e48;
+}
+
+.keys .eq {
+  background: #c98b94;
+  color: #fff;
+}
+
+.keys .zero {
+  grid-column: span 2;
+}
+
+.note {
+  text-align: center;
+  font-size: 12px;
+  color: #888;
+  margin-top: 15px;
+}
+
+/* small phones */
+@media (max-width: 400px) {
+  .calc {
+    padding: 12px;
+  }
+  .keys {
+    gap: 7px;
+  }
+  .keys button {
+    padding: 13px 0;
+    font-size: 16px;
+  }
+  #display {
+    font-size: 26px;
+  }
+}
